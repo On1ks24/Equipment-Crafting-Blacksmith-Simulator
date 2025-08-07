@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Iron 1
+  m_EditorClassIdentifier: 
+  Name: "\u0416\u0435\u043B\u0435\u0437\u043D\u043E\u0435 \u043B\u0435\u0437\u0432\u0438\u0435
+    \u043D\u043E\u0436\u0430"
+  Name_en: Iron knife blade
+  Material: {fileID: 11400000, guid: 8c4892f51946ced4d93868ea12cc7dd0, type: 2}
+  Amount: 1
+  prefab: {fileID: 1562204371806182597, guid: b6bdcaca84871ea4caeebe05bc8b6fe2, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 80471df47ee5b3d4b8a3247cb59ff10f, type: 3}
+  Weapon: {fileID: 11400000, guid: 0aad484a7f7eba34185a941c8f6cdd07, type: 2}
+  degrees: 270
+  Lava: {fileID: 21300000, guid: 355ffa5f0ffbab147a383e8f53dc6410, type: 3}

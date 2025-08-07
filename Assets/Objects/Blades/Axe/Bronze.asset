@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Bronze
+  m_EditorClassIdentifier: 
+  Name: "\u0411\u0440\u043E\u043D\u0437\u043E\u0432\u043E\u0435 \u043B\u0435\u0437\u0432\u0438\u0435
+    \u0442\u043E\u043F\u043E\u0440\u0430"
+  Name_en: Bronze axe blade
+  Material: {fileID: 11400000, guid: d644e490415ea4346b0e9ec74b297766, type: 2}
+  Amount: 2
+  prefab: {fileID: 1562204371806182597, guid: 8628cc2ef19148541af0fdd7db73f584, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 70959cd85b519144fb4e13b098a12e2d, type: 3}
+  Weapon: {fileID: 11400000, guid: 0acf5c7a4150d964a8307e050ab2fe22, type: 2}
+  degrees: 90
+  Lava: {fileID: 21300000, guid: acf1c932b396c644fb348276fd6104d8, type: 3}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Damascus 1
+  m_EditorClassIdentifier: 
+  Name: "\u0414\u0430\u043C\u0430\u0441\u0441\u043A\u043E\u0435 \u043B\u0435\u0437\u0432\u0438\u0435
+    \u043C\u0435\u0447\u0430"
+  Name_en: Damascus sword blade
+  Material: {fileID: 11400000, guid: 574b3e259c19ce944854404f03f02fae, type: 2}
+  Amount: 3
+  prefab: {fileID: 1562204371806182597, guid: b486b7f31db0b394cbc10510b3a19082, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 9d8fbfadafd8d674090c597d6724bc90, type: 3}
+  Weapon: {fileID: 11400000, guid: 05f11bb45eb69ad40b98177081abb09d, type: 2}
+  degrees: 270
+  Lava: {fileID: 21300000, guid: 732da36c24573814aacc429f85c2509c, type: 3}

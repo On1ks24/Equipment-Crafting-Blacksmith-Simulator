@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Silver 1
+  m_EditorClassIdentifier: 
+  Name: "\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u044B\u0439 \u0431\u043E\u0451\u043A
+    \u043C\u043E\u043B\u043E\u0442\u0430"
+  Name_en: Silver hammer head
+  Material: {fileID: 11400000, guid: 4142518320252304492467d8e5034881, type: 2}
+  Amount: 3
+  prefab: {fileID: 1562204371806182597, guid: ee73a28152f3ff642b4d515b6ae5c6c5, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 5f78838bab0add6479f8e2a8d0a30ae6, type: 3}
+  Weapon: {fileID: 11400000, guid: c12c75b45271cc844b55a1658938677b, type: 2}
+  degrees: 90
+  Lava: {fileID: 21300000, guid: c13df2c3fcdc85c4eb1917e94b79d400, type: 3}

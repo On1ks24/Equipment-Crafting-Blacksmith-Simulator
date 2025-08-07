@@ -1,0 +1,9 @@
+Authorization v1.0
+EnvirData v1.002
+InterstitialAdv v1.001
+Leaderboards v1.0
+Localization v1.001
+Review v1.0
+RewardedAdv v1.001
+ServerTime v1.01
+Storage v1.01

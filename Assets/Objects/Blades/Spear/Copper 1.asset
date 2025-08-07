@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Copper 1
+  m_EditorClassIdentifier: 
+  Name: "\u041C\u0435\u0434\u043D\u044B\u0439 \u043D\u0430\u043A\u043E\u043D\u0435\u0447\u043D\u0438\u043A
+    \u043A\u043E\u043F\u044C\u044F"
+  Name_en: Copper spearhead
+  Material: {fileID: 11400000, guid: c0c0548bd524c6b439d46732d8c954e1, type: 2}
+  Amount: 1
+  prefab: {fileID: 1562204371806182597, guid: 45f55cacaeb8a5346b71fb35e603fc31, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 0b48e132e28f3fe4f87be180d0341de9, type: 3}
+  Weapon: {fileID: 11400000, guid: 2ae3d01445eb3284891c727a30cc79e0, type: 2}
+  degrees: 90
+  Lava: {fileID: 21300000, guid: f5c9ec25281c40f4a955c43f84f36be7, type: 3}

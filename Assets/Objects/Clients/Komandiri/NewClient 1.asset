@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d727d64d6dfd46d41ae6c2dfaf2a05d5, type: 3}
+  m_Name: NewClient 1
+  m_EditorClassIdentifier: 
+  i: 0
+  Name: "\u041B\u0435\u0434\u0438"
+  Name_en: Lady
+  phrases:
+  - "\u041A\u0443\u0437\u043D\u0435\u0446, \u044F \u0441\u043B\u044B\u0448\u0430\u043B\u0430,
+    \u0447\u0442\u043E \u0442\u044B \u043C\u043E\u0436\u0435\u0448\u044C \u0441\u043E\u0437\u0434\u0430\u0442\u044C
+    \u043C\u043E\u043B\u043E\u0442, \u0441\u043F\u043E\u0441\u043E\u0431\u043D\u044B\u0439
+    \u0443\u043D\u0438\u0447\u0442\u043E\u0436\u0438\u0442\u044C \u0434\u0440\u0435\u0432\u043D\u0435\u0435
+    \u0447\u0443\u0434\u043E\u0432\u0438\u0449\u0435. \u0414\u043E\u043A\u0430\u0436\u0438
+    \u043C\u043D\u0435, \u0447\u0442\u043E \u0442\u044B \u0434\u043E\u0441\u0442\u043E\u0438\u043D
+    \u0441\u0432\u043E\u0435\u0439 \u0440\u0435\u043F\u0443\u0442\u0430\u0446\u0438\u0438.
+    \u042F \u043D\u0435 \u043F\u0440\u0438\u043C\u0443 \u043D\u0438\u0447\u0435\u0433\u043E,
+    \u043A\u0440\u043E\u043C\u0435 \u0441\u043E\u0432\u0435\u0440\u0448\u0435\u043D\u0441\u0442\u0432\u0430."
+  - "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439, \u043A\u0443\u0437\u043D\u0435\u0446.
+    \u042F \u041B\u0435\u0434\u0438 \u0410\u0434\u0435\u043B\u0438\u043D\u0430, \u0438
+    \u044F \u0437\u043D\u0430\u044E \u043E \u0442\u0432\u043E\u0438\u0445 \u0438\u0441\u043A\u0443\u0441\u043D\u044B\u0445
+    \u0440\u0430\u0431\u043E\u0442\u0430\u0445. \u041C\u043D\u0435 \u043D\u0443\u0436\u0435\u043D
+    1 \u043C\u0435\u0447 \u0438 3 \u0442\u043E\u043F\u043E\u0440\u0430, \u043A\u043E\u0442\u043E\u0440\u044B\u0435
+    \u0431\u0443\u0434\u0443\u0442 \u043D\u0435 \u0442\u043E\u043B\u044C\u043A\u043E
+    \u043C\u043E\u0449\u043D\u044B\u043C\u0438, \u043D\u043E \u0438 \u044D\u043B\u0435\u0433\u0430\u043D\u0442\u043D\u044B\u043C\u0438.
+    \u042F \u043F\u043B\u0430\u043D\u0438\u0440\u0443\u044E \u0432\u044B\u0441\u0442\u0430\u0432\u0438\u0442\u044C
+    \u0438\u0445 \u043D\u0430 \u043F\u0440\u0435\u0434\u0441\u0442\u043E\u044F\u0449\u0435\u043C
+    \u043F\u0440\u0438\u0451\u043C\u0435, \u0447\u0442\u043E\u0431\u044B \u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0441\u0442\u0438
+    \u0432\u043F\u0435\u0447\u0430\u0442\u043B\u0435\u043D\u0438\u0435 \u043D\u0430
+    \u0433\u043E\u0441\u0442\u0435\u0439. \u042F \u0437\u0430\u043F\u043B\u0430\u0447\u0443
+    \u0442\u0435\u0431\u0435 \u0445\u043E\u0440\u043E\u0448\u0443\u044E \u0441\u0443\u043C\u043C\u0443
+    \u2014 \u0435\u0441\u043B\u0438 \u0441\u0434\u0435\u043B\u0430\u0435\u0448\u044C
+    \u0432\u0441\u0435 \u043F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u043E!"
+  - "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u044E, \u043C\u0430\u0441\u0442\u0435\u0440
+    \u043A\u0443\u0437\u043D\u0435\u0446. \u041C\u043D\u0435 \u043D\u0443\u0436\u043D\u043E
+    5 \u043C\u0435\u0447\u0435\u0439 \u0434\u043B\u044F \u043C\u043E\u0438\u0445
+    \u0441\u043E\u043B\u0434\u0430\u0442. \u041C\u044B \u043E\u0445\u0440\u0430\u043D\u044F\u0435\u043C
+    \u0433\u0440\u0430\u043D\u0438\u0446\u044B \u043A\u043E\u0440\u043E\u043B\u0435\u0432\u0441\u0442\u0432\u0430,
+    \u0438 \u043D\u0430\u0448\u0438 \u0432\u0440\u0430\u0433\u0438 \u043D\u0435 \u0434\u0440\u0435\u043C\u043B\u044E\u0442.
+    \u0422\u043E\u043B\u044C\u043A\u043E \u043B\u0443\u0447\u0448\u0435\u0435 \u043E\u0440\u0443\u0436\u0438\u0435
+    \u0441\u043C\u043E\u0436\u0435\u0442 \u0437\u0430\u0449\u0438\u0442\u0438\u0442\u044C
+    \u043D\u0430\u0441 \u043E\u0442 \u0438\u0445 \u043A\u043E\u0437\u043D\u0435\u0439.
+    \u042F \u0437\u0430\u043F\u043B\u0430\u0447\u0443 \u0441\u0442\u043E\u043B\u044C\u043A\u043E,
+    \u0441\u043A\u043E\u043B\u044C\u043A\u043E \u043F\u043E\u0442\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F,
+    \u043B\u0438\u0448\u044C \u0431\u044B \u043C\u043E\u0438 \u043B\u044E\u0434\u0438
+    \u0431\u044B\u043B\u0438 \u0432\u043E\u043E\u0440\u0443\u0436\u0435\u043D\u044B
+    \u0434\u043E\u0441\u0442\u043E\u0439\u043D\u043E."
+  - "\u041F\u0440\u0438\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u044E, \u043C\u0430\u0441\u0442\u0435\u0440.
+    \u041C\u043D\u0435 \u043D\u0443\u0436\u043D\u043E 2 \u043C\u043E\u043B\u043E\u0442\u0430,
+    2 \u043D\u043E\u0436\u0430 \u0438 2 \u0442\u043E\u043F\u043E\u0440\u0430 \u0434\u043B\u044F
+    \u043C\u043E\u0438\u0445 \u0441\u043E\u043B\u0434\u0430\u0442. \u041C\u044B \u0441\u0442\u043E\u043B\u043A\u043D\u0443\u043B\u0438\u0441\u044C
+    \u0441 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u0438\u0435\u043C \u0432 \u044E\u0436\u043D\u044B\u0445
+    \u043F\u0440\u043E\u0432\u0438\u043D\u0446\u0438\u044F\u0445, \u0438 \u043D\u0430\u0448\u0438
+    \u0432\u0440\u0430\u0433\u0438 \u0445\u043E\u0440\u043E\u0448\u043E \u0432\u043E\u043E\u0440\u0443\u0436\u0435\u043D\u044B.
+    \u0422\u043E\u043B\u044C\u043A\u043E \u043B\u0443\u0447\u0448\u0435\u0435 \u043E\u0440\u0443\u0436\u0438\u0435
+    \u0441\u043C\u043E\u0436\u0435\u0442 \u043F\u043E\u043C\u043E\u0447\u044C \u043D\u0430\u043C
+    \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u043F\u043E\u0440\u044F\u0434\u043E\u043A."
+  phrases_en:
+  - Blacksmith, I've heard that you can create a hammer that can destroy an ancient
+    monster. Prove to me that you are worthy of your reputation. I will accept nothing
+    but perfection.
+  - "Hello, blacksmith. I'm Lady Adeline, and I know about your artful work. I need
+    1 sword and 3 axes, which will not only be powerful, but also elegant. I plan
+    to exhibit them at an upcoming reception to impress the guests. I'll pay you
+    a good sum\u2014 if you do everything right!"
+  - Greetings, Master Blacksmith. I need 5 swords for my soldiers. We guard the borders
+    of the kingdom, and our enemies are not asleep. Only the best weapons can protect
+    us from their machinations. I will pay as much as it takes to ensure that my
+    men are adequately armed.
+  - Greetings, Master. I need 2 hammers, 2 knives and 2 axes for my soldiers. We
+    are facing an uprising in the southern provinces, and our enemies are well armed.
+    Only the best weapons can help us restore order.
+  prefab: {fileID: 21300000, guid: 6e32cdb5e9e541841a902adcf4aa2ed4, type: 3}
+  weapon1:
+  - {fileID: 11400000, guid: f4c0af70362e1eb4abb21954933a6a09, type: 2}
+  weapon2:
+  - {fileID: 11400000, guid: 8de07ce1711619846b87676df4d2ff2c, type: 2}
+  - {fileID: 11400000, guid: 9cda338fc9a61e04c9c6e9295b7d9744, type: 2}
+  - {fileID: 11400000, guid: 9cda338fc9a61e04c9c6e9295b7d9744, type: 2}
+  - {fileID: 11400000, guid: 9cda338fc9a61e04c9c6e9295b7d9744, type: 2}
+  weapon3:
+  - {fileID: 11400000, guid: 64da9b9ec4fd3384191b2daca2cef76b, type: 2}
+  - {fileID: 11400000, guid: 64da9b9ec4fd3384191b2daca2cef76b, type: 2}
+  - {fileID: 11400000, guid: 64da9b9ec4fd3384191b2daca2cef76b, type: 2}
+  - {fileID: 11400000, guid: 64da9b9ec4fd3384191b2daca2cef76b, type: 2}
+  - {fileID: 11400000, guid: 64da9b9ec4fd3384191b2daca2cef76b, type: 2}
+  weapon4:
+  - {fileID: 11400000, guid: c12c75b45271cc844b55a1658938677b, type: 2}
+  - {fileID: 11400000, guid: c12c75b45271cc844b55a1658938677b, type: 2}
+  - {fileID: 11400000, guid: f1ccbb09ee470954ca9568f11e6dda44, type: 2}
+  - {fileID: 11400000, guid: f1ccbb09ee470954ca9568f11e6dda44, type: 2}
+  - {fileID: 11400000, guid: 44d652af71a84394095abcb3bf83ef80, type: 2}
+  - {fileID: 11400000, guid: 44d652af71a84394095abcb3bf83ef80, type: 2}
+  isBandit: 0

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Silver 1
+  m_EditorClassIdentifier: 
+  Name: "\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u043D\u043E\u0435 \u043B\u0435\u0437\u0432\u0438\u0435
+    \u043C\u0435\u0447\u0430"
+  Name_en: Silver sword blade
+  Material: {fileID: 11400000, guid: 4142518320252304492467d8e5034881, type: 2}
+  Amount: 3
+  prefab: {fileID: 1562204371806182597, guid: 85a3bafc91310154fa1b8a62ecd4743c, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: ad68778cd2a7429438f5d0373039b321, type: 3}
+  Weapon: {fileID: 11400000, guid: 126642d3c3804174ca2f5637f5bc2668, type: 2}
+  degrees: 270
+  Lava: {fileID: 21300000, guid: ee8e9f96169df5145b583eeea47beb84, type: 3}

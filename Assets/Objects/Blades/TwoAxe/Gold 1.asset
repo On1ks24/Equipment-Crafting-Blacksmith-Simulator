@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Gold 1
+  m_EditorClassIdentifier: 
+  Name: "\u0417\u043E\u043B\u043E\u0442\u043E\u0435 \u043B\u0435\u0437\u0432\u0438\u0435
+    \u0442\u043E\u043F\u043E\u0440\u0430"
+  Name_en: Gold axe blade
+  Material: {fileID: 11400000, guid: b919c63606cfaf645adb5c097651270c, type: 2}
+  Amount: 3
+  prefab: {fileID: 1562204371806182597, guid: d5c0df347923f8b4ab2a6e01e2770d3e, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: c424fd3dd2117ae44b23f2bc76dd97c0, type: 3}
+  Weapon: {fileID: 11400000, guid: 47d7c107ab89b16439d5d48e46b6bdc6, type: 2}
+  degrees: 90
+  Lava: {fileID: 21300000, guid: be3ed9fe6b22f284ab69cfca75c33378, type: 3}

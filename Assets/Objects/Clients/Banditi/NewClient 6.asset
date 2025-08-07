@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d727d64d6dfd46d41ae6c2dfaf2a05d5, type: 3}
+  m_Name: NewClient 6
+  m_EditorClassIdentifier: 
+  i: 0
+  Name: "\u0411\u0430\u043D\u0434\u0438\u0442\u043A\u0430"
+  Name_en: Bandit
+  phrases:
+  - "\u041C\u043D\u0435 \u043D\u0443\u0436\u043D\u043E \u043A\u043E\u043F\u044C\u0435.
+    \u042F \u0441\u043E\u0431\u0438\u0440\u0430\u044E\u0441\u044C \u043E\u0442\u043E\u043C\u0441\u0442\u0438\u0442\u044C
+    \u0437\u0430 \u0441\u0432\u043E\u0435\u0433\u043E \u0434\u0440\u0443\u0433\u0430,
+    \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043F\u043E\u043F\u0430\u043B \u0432
+    \u0431\u0435\u0434\u0443 \u0438\u0437-\u0437\u0430 \u043F\u0440\u0435\u0434\u0430\u0442\u0435\u043B\u044C\u0441\u0442\u0432\u0430.
+    \u041E\u043D \u0431\u044B\u043B \u043B\u0443\u0447\u0448\u0438\u043C \u0438\u0437
+    \u043D\u0430\u0441, \u0438 \u044F \u043D\u0435 \u043F\u043E\u0437\u0432\u043E\u043B\u044E,
+    \u0447\u0442\u043E\u0431\u044B \u0435\u0433\u043E \u0441\u043C\u0435\u0440\u0442\u044C
+    \u043E\u0441\u0442\u0430\u043B\u0430\u0441\u044C \u0431\u0435\u0437\u043D\u0430\u043A\u0430\u0437\u0430\u043D\u043D\u043E\u0439."
+  - "\u041F\u0440\u0438\u0432\u0435\u0442, \u043A\u0443\u0437\u043D\u0435\u0446.
+    \u042F \u043F\u0440\u0438\u0448\u043B\u0430 \u0437\u0430 \u043D\u043E\u0436\u043E\u043C.
+    \u0423 \u043C\u0435\u043D\u044F \u0435\u0441\u0442\u044C \u0432\u0440\u0430\u0433,
+    \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043F\u0440\u0435\u0434\u0430\u043B
+    \u043C\u0435\u043D\u044F. \u041E\u043D \u0434\u0443\u043C\u0430\u0435\u0442,
+    \u0447\u0442\u043E \u044F \u0441\u0434\u0430\u043B\u0430\u0441\u044C, \u043D\u043E
+    \u044F \u0432\u0435\u0440\u043D\u0443\u0441\u044C, \u0447\u0442\u043E\u0431\u044B
+    \u043F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u0435\u043C\u0443, \u0447\u0442\u043E
+    \u044F \u0435\u0449\u0451 \u0436\u0438\u0432\u0430 \u0438 \u043F\u043E\u043B\u043D\u0430
+    \u0441\u0438\u043B."
+  - "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439, \u043A\u0443\u0437\u043D\u0435\u0446.
+    \u042F \u0438\u0449\u0443 \u043A\u043E\u043F\u044C\u0435. \u041C\u043E\u0439
+    \u043A\u043B\u0430\u043D \u0431\u044B\u043B \u0440\u0430\u0437\u0431\u0438\u0442,
+    \u0438 \u044F \u043E\u0434\u043D\u0430 \u043F\u0440\u043E\u0442\u0438\u0432 \u0446\u0435\u043B\u043E\u0433\u043E
+    \u043C\u0438\u0440\u0430. \u042D\u0442\u043E \u043E\u0440\u0443\u0436\u0438\u0435
+    \u2014 \u043C\u043E\u0439 \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439
+    \u0448\u0430\u043D\u0441 \u0432\u0435\u0440\u043D\u0443\u0442\u044C \u0441\u0432\u043E\u044E
+    \u0441\u0435\u043C\u044C\u044E \u0438 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C
+    \u0441\u043F\u0440\u0430\u0432\u0435\u0434\u043B\u0438\u0432\u043E\u0441\u0442\u044C."
+  phrases_en:
+  - I need a spear. I'm going to avenge my friend who got into trouble because of
+    betrayal. He was the best of us, and I won't let his death go unpunished.
+  - Hello, blacksmith. I came for the knife. I have an enemy who betrayed me. He
+    thinks I've given up, but I'll come back to show him that I'm still alive and
+    full of energy.
+  - Hello, blacksmith. I'm looking for a spear. My clan has been defeated, and I
+    am alone against the whole world. This weapon is my only chance to get my family
+    back and restore justice.
+  prefab: {fileID: 21300000, guid: 4740d20fa5dedc44cbf9eccdaf573093, type: 3}
+  weapon1:
+  - {fileID: 11400000, guid: 2ae3d01445eb3284891c727a30cc79e0, type: 2}
+  weapon2:
+  - {fileID: 11400000, guid: 1c1b57300cf17f94c9d6f5b9917f92d3, type: 2}
+  weapon3:
+  - {fileID: 11400000, guid: 2ae3d01445eb3284891c727a30cc79e0, type: 2}
+  weapon4: []
+  isBandit: 1

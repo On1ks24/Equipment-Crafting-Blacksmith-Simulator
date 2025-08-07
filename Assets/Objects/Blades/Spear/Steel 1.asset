@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Steel 1
+  m_EditorClassIdentifier: 
+  Name: "\u0421\u0442\u0430\u043B\u044C\u043D\u043E\u0439 \u043D\u0430\u043A\u043E\u043D\u0435\u0447\u043D\u0438\u043A
+    \u043A\u043E\u043F\u044C\u044F"
+  Name_en: Steel spearhead
+  Material: {fileID: 11400000, guid: 9c4f60f147445b1469cf5c197cee681b, type: 2}
+  Amount: 1
+  prefab: {fileID: 1562204371806182597, guid: e3b6cadd4e410bc4e9d94687a212aeff, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 8030db1699b55434da425fe78181f432, type: 3}
+  Weapon: {fileID: 11400000, guid: fd766b66d5af2cb44ac328779a7d34d8, type: 2}
+  degrees: 90
+  Lava: {fileID: 21300000, guid: 2c93ac8f46775834b83b93a09e7947dc, type: 3}

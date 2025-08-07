@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7283bda0afa63641a307788bf3de8ca, type: 3}
+  m_Name: Tin 1
+  m_EditorClassIdentifier: 
+  Name: "\u0414\u0432\u0443\u0440\u0443\u0447\u043D\u044B\u0439 \u043E\u043B\u043E\u0432\u044F\u043D\u043D\u044B\u0439
+    \u0442\u043E\u043F\u043E\u0440"
+  Name_en: Two-handed tin axe
+  prefab: {fileID: 5898432311969035575, guid: 0ba0d3384daecb547816291aeff72f2e, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 9c05c9346bf1df7479144441650793fe, type: 3}
+  Type: {fileID: 11400000, guid: 96cd84bb0156127448f5da0371b2f84e, type: 2}
+  cost: 650

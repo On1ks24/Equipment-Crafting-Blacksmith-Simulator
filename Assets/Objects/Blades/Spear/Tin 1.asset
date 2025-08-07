@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad9fc89d59e164d96412185baca866, type: 3}
+  m_Name: Tin 1
+  m_EditorClassIdentifier: 
+  Name: "\u041E\u043B\u043E\u0432\u044F\u043D\u043D\u044B\u0439 \u043D\u0430\u043A\u043E\u043D\u0435\u0447\u043D\u0438\u043A
+    \u043A\u043E\u043F\u044C\u044F"
+  Name_en: Tin spearhead
+  Material: {fileID: 11400000, guid: 37786ccb9b5076b4e90dd2eb3c33c54a, type: 2}
+  Amount: 1
+  prefab: {fileID: 1562204371806182597, guid: bbcefcc73fe8a73448284f60b1d866be, type: 3}
+  Icon: {fileID: 7192311431035996958, guid: 6758ebf2aaea680449ec06625329937f, type: 3}
+  Weapon: {fileID: 11400000, guid: 88512fc9be5b2394194902576ad76724, type: 2}
+  degrees: 90
+  Lava: {fileID: 21300000, guid: 497af46ddab59c045938eb34ca8878e6, type: 3}

@@ -1,0 +1,791 @@
+fileFormatVersion: 2
+guid: e1bf654c54ea2444d9b955109e269104
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3748368941958438483
+    second: CEBSimulator_LG_0
+  - first:
+      213: 6774462665079012887
+    second: CEBSimulator_LG_1
+  - first:
+      213: -318676663728583249
+    second: CEBSimulator_LG_2
+  - first:
+      213: -7265346998565452566
+    second: CEBSimulator_LG_3
+  - first:
+      213: 7754602014825064678
+    second: CEBSimulator_LG_4
+  - first:
+      213: -6637625110492267630
+    second: CEBSimulator_LG_5
+  - first:
+      213: -5774729073516603264
+    second: CEBSimulator_LG_6
+  - first:
+      213: 7058579698577240169
+    second: CEBSimulator_LG_7
+  - first:
+      213: 1774146770445206324
+    second: CEBSimulator_LG_8
+  - first:
+      213: 2515370898160245837
+    second: CEBSimulator_LG_9
+  - first:
+      213: -4856098041957680586
+    second: CEBSimulator_LG_10
+  - first:
+      213: 1404420187178853177
+    second: CEBSimulator_LG_11
+  - first:
+      213: 66844830713465914
+    second: CEBSimulator_LG_12
+  - first:
+      213: 4944481507067668117
+    second: CEBSimulator_LG_13
+  - first:
+      213: 3206961423048671242
+    second: CEBSimulator_LG_14
+  - first:
+      213: -3600763726481013942
+    second: CEBSimulator_LG_15
+  - first:
+      213: -4249041954530140235
+    second: CEBSimulator_LG_16
+  - first:
+      213: -2879833395310131911
+    second: CEBSimulator_LG_17
+  - first:
+      213: 4820367983974419808
+    second: CEBSimulator_LG_18
+  - first:
+      213: -2318356877023535095
+    second: CEBSimulator_LG_19
+  - first:
+      213: -942524190757816802
+    second: CEBSimulator_LG_20
+  - first:
+      213: 8330089279798749740
+    second: CEBSimulator_LG_21
+  - first:
+      213: 1552167929364358100
+    second: CEBSimulator_LG_22
+  - first:
+      213: 7582260288788327883
+    second: CEBSimulator_LG_23
+  - first:
+      213: 4409879215364787004
+    second: CEBSimulator_LG_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CEBSimulator_LG_0
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 126
+        width: 717
+        height: 823
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1e5779e4e1bfbc0800000000000000
+      internalID: -3748368941958438483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_1
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 302
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e3e28b6e9b30e50800000000000000
+      internalID: 6774462665079012887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_2
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 302
+        width: 71
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad40444345d39bf0800000000000000
+      internalID: -318676663728583249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_3
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 302
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae44e84f56d4c2b90800000000000000
+      internalID: -7265346998565452566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_4
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 302
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e82d246271ed9b60800000000000000
+      internalID: 7754602014825064678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_5
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 302
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b35e0312b62e3a0800000000000000
+      internalID: -6637625110492267630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_6
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 302
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0881ce2e08a0cdfa0800000000000000
+      internalID: -5774729073516603264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_7
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 302
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960fa7086dc15f160800000000000000
+      internalID: 7058579698577240169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_8
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 302
+        width: 89
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4330bcf76190f9810800000000000000
+      internalID: 1774146770445206324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_9
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 207
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c523f318468e220800000000000000
+      internalID: 2515370898160245837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_10
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 207
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a74ae3f8cab9cb0800000000000000
+      internalID: -4856098041957680586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_11
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 207
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933ee2428b08d7310800000000000000
+      internalID: 1404420187178853177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_12
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 207
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c4fb5f40b7de000800000000000000
+      internalID: 66844830713465914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_13
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 207
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596a143dbb35e9440800000000000000
+      internalID: 4944481507067668117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_14
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 130
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00823d4c6a618c20800000000000000
+      internalID: 3206961423048671242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_15
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 130
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43ccfae774870ec0800000000000000
+      internalID: -3600763726481013942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_16
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 130
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfdf70dade5805c0800000000000000
+      internalID: -4249041954530140235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_17
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 130
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9358b34f8c6c808d0800000000000000
+      internalID: -2879833395310131911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_18
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 130
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d067b542365e240800000000000000
+      internalID: 4820367983974419808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_19
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 130
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900ad6a14ba83dfd0800000000000000
+      internalID: -2318356877023535095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_20
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 130
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16faa10e3b7be2f0800000000000000
+      internalID: -942524190757816802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_21
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 130
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2aa1b5b01c6a9370800000000000000
+      internalID: 8330089279798749740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_22
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 130
+        width: 15
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3248d02886a8510800000000000000
+      internalID: 1552167929364358100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_23
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 130
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd67c36f89993960800000000000000
+      internalID: 7582260288788327883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_24
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 130
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b423628c9033d30800000000000000
+      internalID: 4409879215364787004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CEBSimulator_LG_25
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 398
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2483650c8ebd33341930cedb9b7e9370
+      internalID: -1784460826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 137667a162aa243469085b927f957e78
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CEBSimulator_LG_25: -1784460826
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

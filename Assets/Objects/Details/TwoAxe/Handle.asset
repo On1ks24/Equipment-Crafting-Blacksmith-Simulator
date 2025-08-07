@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd1175fd610b8824899f2640aaa5e967, type: 3}
+  m_Name: Handle
+  m_EditorClassIdentifier: 
+  Name: 
+  prefab: {fileID: 2864928584286154225, guid: 8ce76a91c4fc9f14fae59d97977f1350, type: 3}
+  material: {fileID: 0}
+  ore: {fileID: 11400000, guid: 4c2b278a93de86a4ba7e311e3c70ee98, type: 2}
+  AmountMateial: 3
+  Icon: {fileID: 5183427065388455023, guid: 1bdbf073b1615cc4c981fe0e93c471ec, type: 3}
+  posi: {x: 0, y: -89}
+  degree: 90

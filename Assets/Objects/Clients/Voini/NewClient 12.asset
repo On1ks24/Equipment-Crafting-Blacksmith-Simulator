@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d727d64d6dfd46d41ae6c2dfaf2a05d5, type: 3}
+  m_Name: NewClient 12
+  m_EditorClassIdentifier: 
+  i: 0
+  Name: "\u0412\u043E\u0438\u043D"
+  Name_en: Warrior
+  phrases:
+  - "\u041F\u0440\u0438\u0432\u0435\u0442, \u043A\u0443\u0437\u043D\u0435\u0446.
+    \u041C\u043D\u0435 \u043D\u0443\u0436\u0435\u043D \u043C\u0435\u0447 \u0434\u043B\u044F
+    \u043C\u043E\u0435\u0433\u043E \u0441\u044B\u043D\u0430. \u041E\u043D \u0442\u043E\u043B\u044C\u043A\u043E
+    \u0447\u0442\u043E \u0432\u0441\u0442\u0443\u043F\u0438\u043B \u0432 \u0430\u0440\u043C\u0438\u044E,
+    \u0438 \u044F \u0445\u043E\u0447\u0443, \u0447\u0442\u043E\u0431\u044B \u0443
+    \u043D\u0435\u0433\u043E \u0431\u044B\u043B\u043E \u043D\u0430\u0434\u0435\u0436\u043D\u043E\u0435
+    \u043E\u0440\u0443\u0436\u0438\u0435."
+  - "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439! \u042F \u0441\u043B\u0443\u0436\u0443
+    \u0432 \u043E\u0442\u0440\u044F\u0434\u0435 \"\u0417\u043E\u043B\u043E\u0442\u044B\u0435
+    \u043C\u0435\u0447\u0438\". \u041D\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u043C
+    \u0441\u0440\u0430\u0436\u0435\u043D\u0438\u0438 \u044F \u043F\u043E\u0442\u0435\u0440\u044F\u043B
+    \u0441\u0432\u043E\u0439 \u043C\u0435\u0447, \u0438 \u043C\u043D\u0435 \u043D\u0443\u0436\u0435\u043D
+    \u043D\u043E\u0432\u044B\u0439."
+  - "\u041A\u0443\u0437\u043D\u0435\u0446, \u0441\u0434\u0435\u043B\u0430\u0439 \u043C\u043D\u0435
+    \u043C\u043E\u043B\u043E\u0442, \u0438 \u043F\u043E\u0431\u044B\u0441\u0442\u0440\u0435\u0435.
+    \u041C\u043D\u0435 \u043D\u0430\u0434\u043E \u0441\u043F\u0435\u0448\u0438\u0442\u044C
+    \u043D\u0430 \u0437\u0430\u0434\u0430\u043D\u0438\u0435."
+  phrases_en:
+  - Hello, blacksmith. I need a sword for my son. He just joined the army, and I
+    want him to have a reliable weapon.
+  - Hello! I serve in the Golden Swords squad. I lost my sword in the last battle,
+    and I need a new one.
+  - Blacksmith, make me a hammer, and quickly. I have to hurry on a mission.
+  prefab: {fileID: 21300000, guid: 5d088da768bb7c14e908991dfcd16151, type: 3}
+  weapon1:
+  - {fileID: 11400000, guid: f0fd4f3425586ed44b95c6d9c9bcc6b2, type: 2}
+  weapon2:
+  - {fileID: 11400000, guid: 8d4c6eec0c2b2d440ad7c37e9c49193b, type: 2}
+  weapon3:
+  - {fileID: 11400000, guid: b3a6df77415d28944a9a63de0f57463b, type: 2}
+  weapon4: []
+  isBandit: 0
